@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JW English Games - CEFR Edition</title>
+    <link rel="icon" type="image/jpeg" href="https://jiwynne72-tech.github.io/class_read/generic%20logo.jpg">
+    <link rel="apple-touch-icon" href="https://jiwynne72-tech.github.io/class_read/generic%20logo.jpg">
     <link rel="manifest" href="manifest.json">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
     
@@ -28,7 +30,7 @@
             flex-direction: column;
             align-items: center;
             overflow-x: hidden;
-            padding-bottom: 85px;
+            padding-bottom: 95px;
             transition: background 1.2s cubic-bezier(0.4, 0, 0.2, 1);
             background-size: 400% 400% !important;
             animation: meshAnimation 18s ease infinite !important;
@@ -300,22 +302,73 @@
             bottom: 0;
             left: 0;
             width: 100%;
-            background: rgba(10, 15, 26, 0.85);
+            background: rgba(10, 15, 26, 0.92);
             backdrop-filter: blur(16px);
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 10px 15px;
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 8px 14px;
             z-index: 100;
-            font-size: 12px;
+            font-size: 11px;
             color: #94a3b8;
-            line-height: 1.5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
         }
-        footer.site-footer a { color: #cbd5e1; text-decoration: none; font-weight: 600; margin: 0 4px; }
-        footer.site-footer a:hover { color: #38bdf8; }
+        .footer-brand-logo {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            flex-shrink: 0;
+        }
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+        }
+        footer.site-footer a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.2s ease;
+        }
+        footer.site-footer a:hover {
+            color: #38bdf8;
+        }
+        .footer-icon {
+            width: 13px;
+            height: 13px;
+            flex-shrink: 0;
+        }
+        .footer-sep {
+            color: rgba(255, 255, 255, 0.22);
+            user-select: none;
+        }
+        .footer-copy {
+            font-size: 10px;
+            color: #64748b;
+        }
 
         @media (max-width: 600px) {
+            body { padding-bottom: 110px; }
             .grid { gap: 8px; }
             .tile { font-size: 0.92rem; padding: 12px 6px; min-height: 54px; }
             .date-clue { font-size: 3rem; }
+            footer.site-footer { padding: 7px 10px; gap: 8px; font-size: 10.5px; }
+            .footer-brand-logo { width: 26px; height: 26px; }
         }
     </style>
 </head>
@@ -336,10 +389,41 @@ Language, intuition, and logic.</div>
 </div>
 
 <footer class="site-footer">
-  <a href="https://jiwynne72-tech.github.io/james/" target="_blank">web</a> |
-  <a href="mailto:jwenglish@outlook.it">mail</a> |
-  <a href="https://wa.me/393515316723" target="_blank">whatsapp</a><br>
-  © 2026 JW Consulting
+  <img src="https://jiwynne72-tech.github.io/class_read/generic%20logo.jpg" alt="JW Logo" class="footer-brand-logo">
+  <div class="footer-content">
+    <div class="footer-links">
+      <a href="https://jiwynne72-tech.github.io/james/" target="_blank">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        web
+      </a>
+      <span class="footer-sep">|</span>
+      <a href="mailto:jwenglish@outlook.it">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        email
+      </a>
+      <span class="footer-sep">|</span>
+      <a href="https://wa.me/393515316723" target="_blank">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="#25D366"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+        whatsapp
+      </a>
+      <span class="footer-sep">|</span>
+      <a href="https://www.facebook.com/profile.php?id=100082984219547" target="_blank">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="#1877F2"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        fb
+      </a>
+      <span class="footer-sep">|</span>
+      <a href="https://www.youtube.com/@jameswynne72" target="_blank">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        youtube
+      </a>
+      <span class="footer-sep">|</span>
+      <a href="https://www.linkedin.com/in/james-wynne-2623886/" target="_blank">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="#0A66C2"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        linkedin
+      </a>
+    </div>
+    <div class="footer-copy">© 2026 JW Consulting</div>
+  </div>
 </footer>
 
 <script>
